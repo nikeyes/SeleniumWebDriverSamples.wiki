@@ -8,5 +8,5 @@
 1. Añadir paquete Nuget de Selenium Support al proyecto (Selenium.Support)
 1. Borrar UnitTest1 del proyecto
 1. Crear un nuevo test desde Botón Derecho-> Add -> Unit Test y llamarlo BusquedaEnGoogleTest
-1.Añadir el siguiente código: ``
-1.Ejecutar el test
+1. Añadir el siguiente código: ``
+1. Ejecutar el test
