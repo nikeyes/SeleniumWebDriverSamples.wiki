@@ -2,6 +2,10 @@
 * Firefox 46 o inferior (Firefox 47 y 48 usan geckoDriver que por el momento es muy inestable: GeckoDriver: https://github.com/mozilla/geckodriver/releases)
 * Visual Studio 2013 o superior
 
+# Ejercicio:
+* Hace una búsqueda en google de la palabra Selenium WebDriver.
+* Clickar el primer enlace de los resultados.
+* Comprobar que la url es la de la página de Selenium WebDriver.
 
 # Pasos a seguir:
 1. Añadir la ruta donde esté instalado Firefox a la variable PATH del sistema
