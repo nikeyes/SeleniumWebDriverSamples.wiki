@@ -8,6 +8,5 @@
 1. Primero descomentar wait explícito y ejecutar el test
 1. Comentar wait explícito, descomentar wait until y ejecutar el test. 
 1. La web llega a Selenium WebDriver pero el test sigue fallando.
-1. Explicar casuística buscador de google y links:
-* * Los anchors de google apuntan a urls propias de google para hacer rastreo de Urls. El link real a donde se redirije está en el atributo "data-href" del anchor y se usa en el mousedown,
-1. Discutir cual es mejor opción.
+1. Explicar casuística buscador de google y links: Los anchors de google apuntan a urls propias de google para hacer rastreo de Urls. El link real a donde se redirije está en el atributo "data-href" del anchor y se usa en el mousedown,
+1. Discutir cual es mejor opción: añadir waits, validar "data-href", otros.
