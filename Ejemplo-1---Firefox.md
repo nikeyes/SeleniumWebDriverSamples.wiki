@@ -1,7 +1,7 @@
 # Requisitos:
-* Firefox
+* Firefox 46 o inferior (Firefox 47 y 48 usan geckoDriver que por el momento es muy inestable: GeckoDriver: https://github.com/mozilla/geckodriver/releases)
 * Visual Studio 2013 o superior
-* GeckoDriver: https://github.com/mozilla/geckodriver/releases
+
 
 # Pasos a seguir:
 1. Descomprimir Geckodriver.exe, cambiar el nombre por wires.exe y añadirlo a la variable PATH.
