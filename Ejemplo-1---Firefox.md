@@ -1,7 +1,8 @@
 # Requisitos:
 * Firefox
 * Visual Studio 2013 o superior
-
+* GeckoDriver: https://github.com/mozilla/geckodriver/releases
+* Wires.exe: https://github.com/mozilla/geckodriver/releases -> bajar hasta encontrarlo.
 # Pasos a seguir:
 1. Crear un Proyecto de Unit Test en Visual Studio
 1. Añadir paquete Nuget de Selenium WebDriver al proyecto (Selenium.WebDriver)
