@@ -7,4 +7,6 @@
 1. Ejecutar el test sin paso a paso (El test no funciona.....)
 1. Primero descomentar wait explícito y ejecutar el test
 1. Comentar wait explícito, descomentar wait until y ejecutar el test. 
+1. La web llega a Selenium WebDriver pero el test sigue fallando.
+1. Explicar casuística buscador de google y links.
 1. Discutir cual es mejor opción.
