@@ -4,7 +4,7 @@
 
 
 # Pasos a seguir:
-1. Descomprimir Geckodriver.exe, cambiar el nombre por wires.exe y añadirlo a la variable PATH.
+1. Añadir la ruta donde esté instalado Firefox a la variable PATH
 1. Crear un Proyecto de Unit Test en Visual Studio
 1. Añadir paquete Nuget de Selenium WebDriver al proyecto (Selenium.WebDriver)
 1. Añadir paquete Nuget de Selenium Support al proyecto (Selenium.Support)
