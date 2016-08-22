@@ -10,5 +10,6 @@
 1. Añadir paquete Nuget de Selenium Support al proyecto (Selenium.Support)
 1. Borrar UnitTest1 del proyecto
 1. Crear un nuevo test desde Botón Derecho-> Add -> Unit Test y llamarlo BusquedaEnGoogleTestInFirefox
-1. Añadir el siguiente código: ``
-1. Ejecutar el test
+1. Añadir el código del ejemplo 1: 
+1. Ejecutar el test con Debug paso a paso para ver que ocurre en cada paso. Funciona OK.
+1. Ejecutar el test sin depurar y falla (el test es más rápido que la web)
