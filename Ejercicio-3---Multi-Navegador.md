@@ -6,7 +6,7 @@
 FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
 FirefoxProfile profile = new FirefoxProfile();
 IWebDriver webDriver = new FirefoxDriver(binary, profile);
-'''
+```
 
 # 2. Firefox 47+
 * Utilizar el Webdriver GeckoDriver https://github.com/mozilla/geckodriver/releases, antes conocido como Wires. Descargar
