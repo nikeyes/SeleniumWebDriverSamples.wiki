@@ -4,7 +4,7 @@
 ```cs
 using OpenQA.Selenium.Firefox;
 // ...
-IWebDriver driver = new FirefoxDriver();
+IWebDriver webDriver = new FirefoxDriver();
 ```
 
 * Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
@@ -30,7 +30,7 @@ IWebDriver webDriver = new FirefoxDriver(binary, profile);
 ```cs
 using OpenQA.Selenium.Chrome;
 //...
-IWebDriver driver = new ChromeDriver();
+IWebDriver webDriver = new ChromeDriver();
 ```
 
 # 4. Internet Explorer:
@@ -41,7 +41,10 @@ IWebDriver driver = new ChromeDriver();
 ```cs
 using OpenQA.Selenium.IE;
 //...
-IWebDriver driver = new InternetExplorerDriver();
+InternetExplorerOptions optionsIE = new InternetExplorerOptions();
+optionsIE.PageLoadStrategy = InternetExplorerPageLoadStrategy.Eager;
+optionsIE.EnsureCleanSession = true;
+IWebDriver webDriver = new InternetExplorerDriver(optionsIE);
 ```
 
 # 5. Edge:
@@ -66,5 +69,5 @@ ProgramFiles%"), serverPath);
 // location for MicrosoftWebDriver.exe
 EdgeOptions options = new EdgeOptions();
 options.PageLoadStrategy = EdgePageLoadStrategy.Eager;
-IWebDriver driver = new EdgeDriver(serverPath, options);
+IWebDriver webDriver = new EdgeDriver(serverPath, options);
 ```
