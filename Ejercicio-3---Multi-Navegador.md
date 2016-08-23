@@ -2,9 +2,11 @@
 * WebDriver viene integrado. Solo hay que añadir la ruta de instalación a la variable de sistema PATH
 * Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
 
-`FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
- FirefoxProfile profile = new FirefoxProfile();
- IWebDriver webDriver = new FirefoxDriver(binary, profile);`
+```cs
+FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
+FirefoxProfile profile = new FirefoxProfile();
+IWebDriver webDriver = new FirefoxDriver(binary, profile);
+'''
 
 # 2. Firefox 47+
 * Utilizar el Webdriver GeckoDriver https://github.com/mozilla/geckodriver/releases, antes conocido como Wires. Descargar
