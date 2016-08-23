@@ -8,6 +8,6 @@
 * Class Name -> webDriver.FindElement(By.ClassName("table"))
 * CSS -> webDriver.FindElement(By.CssSelector, "#login > input[type="text"]"))
 
-#Ejercicio
+# 2. Pasos a seguir:
 1. Navegar a Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
 
