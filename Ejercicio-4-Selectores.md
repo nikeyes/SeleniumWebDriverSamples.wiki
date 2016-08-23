@@ -1,4 +1,4 @@
-1. Tipos de selectores disponibles:
+# 1. Tipos de selectores disponibles:
 * ID -> webDriver.FindElement(By.Id("user"))
 * Name -> webDriver.FindElement(By.Name("username"))
 * Link Text -> webDriver.FindElement(By.LinkText("Login"))
@@ -8,5 +8,6 @@
 * Class Name -> webDriver.FindElement(By.ClassName("table"))
 * CSS -> webDriver.FindElement(By.CssSelector, "#login > input[type="text"]"))
 
+#Ejercicio
 1. Navegar a Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
 
