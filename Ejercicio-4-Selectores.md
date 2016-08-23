@@ -1,5 +1,5 @@
 # 1. Tipos de selectores disponibles:
-* ID -> webDriver.FindElement(By.Id("user"))
+* ID -> **webDriver.FindElement(By.Id**("user"))
 * Name -> webDriver.FindElement(By.Name("username"))
 * Link Text -> webDriver.FindElement(By.LinkText("Login"))
 * Partial Link Text -> webDriver.FindElement(By.PartialLinkText("Next"))
