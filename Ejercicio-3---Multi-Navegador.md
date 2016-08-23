@@ -1,4 +1,4 @@
-# 1. Firefox 46 o menos
+# 1. Firefox 46-
 * WebDriver viene integrado. Solo hay que añadir la ruta de instalación a la variable de sistema PATH
 * Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
 
