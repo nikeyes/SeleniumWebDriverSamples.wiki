@@ -94,3 +94,9 @@ EdgeOptions options = new EdgeOptions();
 options.PageLoadStrategy = EdgePageLoadStrategy.Eager;
 IWebDriver webDriver = new EdgeDriver(serverPath, options);
 ```
+
+# Cambiar UserAgent
+
+# Ejecutar el mismo test en varios navegadores
+
+# Ejecutar un test con el emulador móvil de Chorme
