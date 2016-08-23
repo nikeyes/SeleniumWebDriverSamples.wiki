@@ -18,7 +18,9 @@
 
 * Uso: **Elemento.Accion**
 * Ejemplo: 
+```cs
 webDriver.FindElement(By.LinkText("Download")).Click();
+```
 
 # 3. Acciones avanzadas:
 * ClickAndHold()
@@ -32,7 +34,8 @@ webDriver.FindElement(By.LinkText("Download")).Click();
 * KeyDown()
 * KeyUp()
 
-*Ejemplo: 
+*Ejemplo:
+```cs
 IWebElement elem = webDriver.FindElement(By.Id("pass"));
 Actions builder = new Actions(driver);
 builder.ContextClick(elem)
@@ -42,7 +45,7 @@ builder.ContextClick(elem)
 .SendKeys(Keys.Down)
 .SendKeys(Keys.Return)
 .Perform();
-
+```
 
 
 # 3. Pasos a seguir:
