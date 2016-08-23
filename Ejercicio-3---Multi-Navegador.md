@@ -18,3 +18,5 @@
 
 # 4. Internet Explorer:
 * Descargar el driver de http://www.seleniumhq.org/download/ apartado: The Internet Explorer Driver Server
+* Toda la información relativa a la instalación está en: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver
+* Yo tuve que ir a la configuración de IE, pestaña Seguridad y para todas las zonas tener activado o desactivo el flag "Activar modo protegido".
