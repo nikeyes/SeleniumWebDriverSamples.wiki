@@ -1,8 +1,17 @@
 # 1. Firefox 46-
-* WebDriver viene integrado. Solo hay que añadir la ruta de instalación a la variable de sistema PATH
+* WebDriver viene integrado. Solo hay que añadir la ruta de instalación a la variable de sistema PATH.
+* Ejemplo: 
+```cs
+using OpenQA.Selenium.Firefox;
+// ...
+IWebDriver driver = new FirefoxDriver();
+```
+
 * Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
 
 ```cs
+using OpenQA.Selenium.Firefox;
+// ...
 FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
 FirefoxProfile profile = new FirefoxProfile();
 IWebDriver webDriver = new FirefoxDriver(binary, profile);
