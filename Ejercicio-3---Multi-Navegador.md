@@ -26,7 +26,7 @@ IWebDriver webDriver = new FirefoxDriver(binary, profile);
 * Descargar ChromeDriver de http://chromedriver.storage.googleapis.com/index.html. Mirar el fichero LATEST_RELEASE para saber cual es la última versión.
 * Copiar el ejecutable en una carpeta.
 * Añadir la carpeta a la variable PATH del sistema
-*Ejemplo:
+* Ejemplo:
 ```cs
 using OpenQA.Selenium.Chrome;
 //...
@@ -47,4 +47,24 @@ IWebDriver driver = new InternetExplorerDriver();
 # 5. Edge:
 * Descargar WebDriver de: https://www.microsoft.com/en-us/download/details.aspx?id=48212
 * Instalar
-
+* Ejemplo: 
+```cs
+using System.IO;
+using OpenQA.Selenium.Edge;
+// ...
+string serverPath = "Microsoft Web Driver";
+if (System.Environment.Is64BitOperatingSystem)
+{
+serverPath = Path.Combine(System.Environment.ExpandEnvironmentVariables("%\
+ProgramFiles(x86)%"), serverPath);
+}
+else
+{
+serverPath = Path.Combine(System.Environment.ExpandEnvironmentVariables("%\
+ProgramFiles%"), serverPath);
+}
+// location for MicrosoftWebDriver.exe
+EdgeOptions options = new EdgeOptions();
+options.PageLoadStrategy = EdgePageLoadStrategy.Eager;
+IWebDriver driver = new EdgeDriver(serverPath, options);
+```
