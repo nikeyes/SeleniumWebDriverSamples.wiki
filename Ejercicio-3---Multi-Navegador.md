@@ -18,5 +18,10 @@
 
 # 4. Internet Explorer:
 * Descargar el driver de http://www.seleniumhq.org/download/ apartado: The Internet Explorer Driver Server
-* Toda la información relativa a la instalación está en: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver
+* Instalar. Toda la información relativa a la instalación está en: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver
 * Yo tuve que ir a la configuración de IE, pestaña Seguridad y para todas las zonas tener activado o desactivo el flag "Activar modo protegido": http://www.software-testing-tutorials-automation.com/2015/07/how-to-run-selenium-webdriver-test.html
+
+# 5. Edge:
+* Descargar WebDriver de: https://www.microsoft.com/en-us/download/details.aspx?id=48212
+* Instalar
+
