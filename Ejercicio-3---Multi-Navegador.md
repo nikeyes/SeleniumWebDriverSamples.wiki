@@ -23,7 +23,26 @@ IWebDriver webDriver = new FirefoxDriver(binary, profile);
 # 2. Firefox 47+
 * Utilizar el Webdriver GeckoDriver https://github.com/mozilla/geckodriver/releases, antes conocido como Wires. Descargar
 * Copiar el ejecutable en una carpeta.
-* Añadir la carpeta a la variable PATH del sistema
+* Añadir la carpeta a la variable PATH del sistema.
+* Ejemplo:
+```cs
+using OpenQA.Selenium.Firefox;
+// ...
+FirefoxProfile profile = new FirefoxProfile();
+profile.AcceptUntrustedCertificates = true;
+IWebDriver webDriver = new FirefoxDriver(profile);
+```
+
+* Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
+
+```cs
+using OpenQA.Selenium.Firefox;
+// ...
+FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
+FirefoxProfile profile = new FirefoxProfile();
+profile.AcceptUntrustedCertificates = true;
+IWebDriver webDriver = new FirefoxDriver(binary, profile);
+```
 
 # 3. Chrome: 
 * Descargar ChromeDriver de http://chromedriver.storage.googleapis.com/index.html. Mirar el fichero LATEST_RELEASE para saber cual es la última versión.
