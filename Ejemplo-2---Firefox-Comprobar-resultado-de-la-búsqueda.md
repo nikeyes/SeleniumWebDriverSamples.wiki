@@ -1,7 +1,7 @@
 # Requisitos:
 * Haber completado el [Ejercicio 1](https://github.com/nikeyes/SeleniumWebDriverSamples/wiki/Ejemplo-1---Firefox-B%C3%BAsqueda-en-Google)
 
-# Pasos a seguir:
+# Ejercicio:
 1. Abrir **Ejemplo2\inicial\BusquedaEnGoogleTestInFirefox.cs**
 1. Intentar implementar los comentarios con **///TODO Implementar**
 1. Ejecutar el Test en modo debug paso a paso
