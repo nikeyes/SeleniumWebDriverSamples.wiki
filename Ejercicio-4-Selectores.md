@@ -13,7 +13,7 @@
 * Clear()
 * getText()
 * Submit()
-* GetAttribute
+* GetAttribute("nombre atributo")
 * Click()
 
 * Uso: **Elemento.Accion**
