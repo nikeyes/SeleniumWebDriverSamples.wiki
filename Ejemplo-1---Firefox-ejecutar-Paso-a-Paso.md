@@ -10,3 +10,4 @@
 # Pasos a seguir:
 1. Abrir la solución **SeleniumWebDriverSamples.sln**
 1. Abrir el fichero **Ejemplo1\inicial\BusquedaEnGoogleTestInFirefox.cs**
+1. Completar cada linea de comentarios
