@@ -15,7 +15,10 @@
 * Submit()
 * GetAttribute
 * Click()
+
 * Uso: **Elemento.Accion**
+* Ejemplo: 
+webDriver.FindElement(By.LinkText("Download")).Click();
 
 # 3. Acciones avanzadas:
 * ClickAndHold()
@@ -28,6 +31,19 @@
 * Release()
 * KeyDown()
 * KeyUp()
+
+*Ejemplo: 
+IWebElement elem = webDriver.FindElement(By.Id("pass"));
+Actions builder = new Actions(driver);
+builder.ContextClick(elem)
+.SendKeys(Keys.Down)
+.SendKeys(Keys.Down)
+.SendKeys(Keys.Down)
+.SendKeys(Keys.Down)
+.SendKeys(Keys.Return)
+.Perform();
+
+
 
 # 3. Pasos a seguir:
 1. Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
