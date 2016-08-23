@@ -8,13 +8,14 @@
 * Class Name -> **webDriver.FindElement(By.ClassName(**"table"))
 * CSS -> **webDriver.FindElement(By.CssSelector(**"#login > input[type="text"]"))
 
-# 2. Acciones básicas: WebDriver.
+# 2. Acciones básicas:
 * SendKeys("Texto")
 * Clear()
 * getText()
 * Submit()
 * GetAttribute
 * Click()
+* Uso: **Elemento.Accion**
 
 # 3. Acciones avanzadas:
 * ClickAndHold()
