@@ -49,12 +49,13 @@ builder.ContextClick(elem)
 
 
 # 4. Ejercicio:
-1. Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
+1. Navegar a: https://cbracco.github.io/html5-test-page/ 
+1. Probar los diferentes tipos de selectores
 1. Escribir texto en un input
 1. Seleccionar una opción de un checkbox
 1. Seleccionar una opción de un DropDownList
 1. Click en un link
 1. Click en un botón
-1. Navegar hasta: http://m.habitaclia.com/comprar-vivienda-en-barcelona/provincia_barcelona-barcelones-area_6/m_filtros.htm y desmarcar el checkbox "Pisos"
+1. Navegar a: http://m.habitaclia.com/comprar-vivienda-en-barcelona/provincia_barcelona-barcelones-area_6/m_filtros.htm y desmarcar el checkbox "Pisos"
 
 
