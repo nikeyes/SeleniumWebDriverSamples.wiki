@@ -16,8 +16,8 @@
 * GetAttribute("nombre atributo")
 * Click()
 
-* Uso: **Elemento.Accion**
-* Ejemplo: 
+Uso: **Elemento.Accion**
+Ejemplo: 
 ```cs
 webDriver.FindElement(By.LinkText("Download")).Click();
 ```
@@ -34,7 +34,7 @@ webDriver.FindElement(By.LinkText("Download")).Click();
 * KeyDown()
 * KeyUp()
 
-*Ejemplo:
+Ejemplo:
 ```cs
 IWebElement elem = webDriver.FindElement(By.Id("pass"));
 Actions builder = new Actions(driver);
