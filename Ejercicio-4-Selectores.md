@@ -15,5 +15,6 @@
 1. Seleccionar una opción de un DropDownList
 1. Click en un link
 1. Click en un botón
+1. Navegar hasta: http://m.habitaclia.com/comprar-vivienda-en-barcelona/provincia_barcelona-barcelones-area_6/m_filtros.htm y desmarcar el checkbox "Pisos"
 
 
