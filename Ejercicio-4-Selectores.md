@@ -9,7 +9,7 @@
 * CSS -> **webDriver.FindElement(By.CssSelector(**"#login > input[type="text"]"))
 
 # 2. Pasos a seguir:
-1. Navegar a Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
+1. Navegar a la página: https://cbracco.github.io/html5-test-page/ y probar los selectores
 1. Escribir texto en un input
 1. Seleccionar una opción de un checkbox
 1. Seleccionar una opción de un DropDownList
