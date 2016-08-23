@@ -17,6 +17,12 @@ IWebDriver webDriver = new FirefoxDriver(binary, profile);
 * Descargar ChromeDriver de http://chromedriver.storage.googleapis.com/index.html. Mirar el fichero LATEST_RELEASE para saber cual es la última versión.
 * Copiar el ejecutable en una carpeta.
 * Añadir la carpeta a la variable PATH del sistema
+*Ejemplo:
+´´´cs
+using OpenQA.Selenium.Chrome;
+//...
+IWebDriver driver = new ChromeDriver();
+´´´
 
 # 4. Internet Explorer:
 * Descargar el driver de http://www.seleniumhq.org/download/ apartado: The Internet Explorer Driver Server
