@@ -4,7 +4,9 @@
 ```cs
 using OpenQA.Selenium.Firefox;
 // ...
-IWebDriver webDriver = new FirefoxDriver();
+FirefoxProfile profile = new FirefoxProfile();
+profile.AcceptUntrustedCertificates = true;
+IWebDriver webDriver = new FirefoxDriver(profile);
 ```
 
 * Si esto no funciona utiliar esta inicialización para crear el objeto webDriver: 
@@ -14,6 +16,7 @@ using OpenQA.Selenium.Firefox;
 // ...
 FirefoxBinary binary = new FirefoxBinary(@"C:\Program Files\Mozilla Firefox\Firefox.exe");
 FirefoxProfile profile = new FirefoxProfile();
+profile.AcceptUntrustedCertificates = true;
 IWebDriver webDriver = new FirefoxDriver(binary, profile);
 ```
 
